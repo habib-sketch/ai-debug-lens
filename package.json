@@ -1,0 +1,47 @@
+{
+  "name": "ai-debug-lens",
+  "version": "2.0.0",
+  "description": "A zero-dependency developer utility that intercepts console errors at runtime, captures surrounding source-code context, and serves a live dashboard with one-click AI prompt generation.",
+  "license": "ISC",
+  "author": {
+    "name": "Habib Azzabou"
+  },
+  "type": "commonjs",
+  "main": "index.js",
+  "keywords": [
+    "debug",
+    "debugging",
+    "developer-tools",
+    "devtools",
+    "error-handling",
+    "console",
+    "ai",
+    "dashboard",
+    "logging",
+    "stack-trace",
+    "source-context",
+    "nodejs"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "scripts": {
+    "start": "node example.js",
+    "test": "node --test",
+    "lint": "npx eslint index.js",
+    "prepublishOnly": "npm test"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/habib-sketch/ai-debug-lens.git"
+  },
+  "bugs": {
+    "url": "https://github.com/habib-sketch/ai-debug-lens/issues"
+  },
+  "homepage": "https://github.com/habib-sketch/ai-debug-lens#readme"
+}
